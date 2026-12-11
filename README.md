@@ -28,7 +28,7 @@ Ohm's law gives the current: **I = (V_A − V_B) / 220 Ω**. Each data point ave
 Each LED was swept once, 150 points per sweep. The ideality factor comes from a straight-line fit of ln(I) against V between 0.05 and 1 mA (19 to 34 points per LED).
 
 ![I-V curves](plots/iv_linear.png)
-![I-V curves, log scale](plots/iv_log.png)
+![I-V curves, log scale](iv_log.png)
 
 **What the data shows**
 
