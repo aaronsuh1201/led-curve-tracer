@@ -1,0 +1,4 @@
+LED,"peak wavelength (nm, typical)",photon energy (eV),turn-on at 0.1 mA (V),ideality factor n,points in fit,points total
+blue,470,2.64,2.53,1.73,19,150
+green,570,2.18,1.86,1.64,23,150
+red,625,1.98,1.76,1.8,34,150
