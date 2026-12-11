@@ -4,7 +4,7 @@ A small instrument that measures the current–voltage (I–V) curve of an LED, 
 
 ![Turning the knob sweeps the LED from off to fully on](images/demo.gif)
 
-*Turning the knob sweeps the voltage and the blue LED lights up. [Full video](images/demo.mp4)*
+*Turning the knob sweeps the voltage and the blue LED lights up. [Full video](demo.gif)*
 
 ![Circuit schematic](images/schematic.png)
 
